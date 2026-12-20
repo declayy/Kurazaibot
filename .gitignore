@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+activity-dist/
+activity-deploy/
+*.tar
+audit.json
+panel.old.txt
+panel.pre-redesign.js
+panel.source.txt
+preview-*.png
+sample.png
+atlas[0-9].png
+card[0-9].png
+theme[0-9].png

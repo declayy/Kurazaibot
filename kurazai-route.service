@@ -1,0 +1,8 @@
+[Unit]
+Description=Kurazai HTTPS route
+After=kurazai-web.service
+[Service]
+Type=oneshot
+WorkingDirectory=%h/discord-bot
+ExecStart=/usr/bin/python3 route.py
+NoNewPrivileges=true

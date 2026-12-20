@@ -1,0 +1,7 @@
+[Unit]
+Description=Restore Kurazai route after Caddy reload
+[Timer]
+OnStartupSec=10
+OnUnitActiveSec=90
+[Install]
+WantedBy=timers.target

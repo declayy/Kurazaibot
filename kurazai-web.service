@@ -1,0 +1,13 @@
+[Unit]
+Description=Kurazai web
+
+[Service]
+WorkingDirectory=%h/discord-bot
+ExecStart=%h/discord-bot/runtime/bin/node web.js
+Restart=always
+RestartSec=12
+RestartPreventExitStatus=78
+NoNewPrivileges=true
+UMask=0077
+[Install]
+WantedBy=default.target
